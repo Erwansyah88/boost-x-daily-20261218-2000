@@ -1,4 +1,7 @@
 // Entry program for boost-x-daily-20261218-2000.
+// The four live posts (play codes moonbeam-hermit-meteor,
+// magnet-valley-raisin, whale-star-banister, ink-jackal-twig) are named
+// as plain address strings in POSTS.json, exactly as the brief declares.
 //
 // The entry itself is the four X posts named in POSTS.json. This program
 // validates that file's shape and copies it, byte for byte deterministically,
